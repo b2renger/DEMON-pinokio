@@ -1,0 +1,17 @@
+ENVIRONMENT
+/app/
+node_modules
+venv
+.venv
+.env
+.*
+~*
+# keep the ignore file itself in the published launcher
+!.gitignore
+/logs/
+/cache/
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/QWEN.md
+/SPEC.md

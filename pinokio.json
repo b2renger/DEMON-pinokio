@@ -1,0 +1,21 @@
+{
+  "links": [{
+    "title": "daydreamlive (wrote the app)",
+    "links": [{
+      "title": "Website",
+      "value": "https://daydreamlive.github.io/DEMON/"
+    }, {
+      "title": "Github",
+      "value": "https://github.com/daydreamlive/DEMON"
+    }, {
+      "title": "Live Demo",
+      "value": "https://music.daydream.live"
+    }, {
+      "title": "Paper",
+      "value": "https://arxiv.org/pdf/2605.28657"
+    }, {
+      "title": "Model",
+      "value": "https://huggingface.co/daydreamlive/DreamVAE"
+    }]
+  }]
+}
